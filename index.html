@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>語彙力テスト（教師用）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>語彙力テスト（教師用）</h1>
+
+  <div class="box">
+    <p>以下の形式で単語を入力してください（日本語=英語）</p>
+    <p><code>りんご=apple<br>本=book</code></p>
+
+    <textarea id="wordInput" placeholder="日本語=英語 を1行ずつ入力"></textarea><br>
+    <input type="text" id="unitName" placeholder="単元名を入力">
+    <br>
+    <button id="saveBtn">単元を保存</button>
+  </div>
+
+  <div class="box">
+    <h3>登録済みの単元</h3>
+    <select id="unitSelect"></select>
+    <button id="deleteBtn">削除</button>
+  </div>
+
+  <div class="box">
+    <a href="student.html" class="link-btn">生徒用ページへ →</a>
+  </div>
+
+  <script src="teacher.js"></script>
+</body>
+</html>
